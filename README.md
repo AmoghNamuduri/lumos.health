@@ -1,5 +1,8 @@
 # lumos.health
 
+🏆 Best use of Dedalus Containers 
+🏆 Best use of Sonar - Runner ups
+
 AI-powered early detection and surveillance for **Noma** (cancrum oris) — a gangrenous infection that destroys children's faces within 72 hours. Built for community health workers in sub-Saharan Africa at HackPrinceton 2026.
 
 Noma kills **90% of children** without treatment but costs **$1 to cure** if caught at Stage 1. 140,000 new cases annually go almost entirely undetected until it's too late.
